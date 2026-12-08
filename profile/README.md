@@ -6,7 +6,7 @@
 
 # Rerun: Build on robotics native foundations
 
-[Rerun](https://www.rerun.io/) DB and SDK are built from the ground up for robotics data. Build tools, manage and analyze data, and train models on the same common foundation that scales from research to production. SDKs for Python, Rust, and C++.
+[Rerun](https://www.rerun.io/) SDK is an open-source toolkit for robotics data, from collection to training and deployment. It equips agents to work with your data and build on top of it, reliably and fast. It includes the Rerun Viewer and Rerun DB local to inspect and query your data. SDKs for Python, Rust, and C++.
 
 We are a Rust shop and are building on top of [`egui`](https://github.com/emilk/egui) and [`wgpu`](https://github.com/gfx-rs/wgpu) to create an app that is flexible, fast, and works on desktop as well as on the web.
 
